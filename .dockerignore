@@ -1,0 +1,17 @@
+.git
+.gitignore
+node_modules
+.next
+out
+build
+coverage
+.env*
+!.env.example
+.context
+.gstack
+.vercel
+asrs-overview
+*.log
+*.dump
+Dockerfile
+.dockerignore
